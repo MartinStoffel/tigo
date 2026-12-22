@@ -1,0 +1,22 @@
+{
+    "config": {
+        "abort": {
+            "already_configured": "Das Gerät ist bereits eingerichtet"
+        },
+        "error": {
+            "cannot_connect": "Verbindung fehlgeschlagen",
+            "invalid_auth": "Ungültige Zugangsdaten",
+            "unknown": "Unerwarteter Fehler"
+        },
+        "step": {
+            "user": {
+                "description": "Gib deine Anmeldedaten für https://ei.tigoenergy.com/ ein.",
+                "data": {
+                    "systemid": "System-ID",
+                    "username": "E-Mail-Adresse",
+                    "password": "Passwort"
+                }
+            }
+        }
+    }
+}
